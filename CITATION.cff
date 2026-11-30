@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the technical memorandum below."
+title: "Terrestrial Reference Frames for Space Geodesy"
+authors:
+  - family-names: Lowman
+    given-names: Paul D.
+    name-suffix: Jr.
+  - family-names: Yates
+    given-names: Jacob
+repository-code: "https://github.com/yates-research/terrestrial-reference-frames-2003"
+url: "https://ntrs.nasa.gov/citations/20260011400"
+keywords:
+  - space geodesy
+  - terrestrial reference frame
+  - geodynamics
+  - DTAM
+preferred-citation:
+  type: report
+  title: "Terrestrial Reference Frames for Space Geodesy"
+  authors:
+    - family-names: Lowman
+      given-names: Paul D.
+      name-suffix: Jr.
+    - family-names: Yates
+      given-names: Jacob
+  institution:
+    name: "NASA Goddard Space Flight Center"
+  number: "NASA/TM-20260011400"
+  year: 2003
+  month: 7
+  url: "https://ntrs.nasa.gov/citations/20260011400"
